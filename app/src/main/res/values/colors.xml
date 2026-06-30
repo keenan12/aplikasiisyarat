@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- SignBuddy Primary Color Palette (Blue / Medical / Clean) -->
+    <color name="primary">#1976D2</color> <!-- Blue -->
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#00BCD4</color> <!-- Cyan -->
+    <color name="accent_dark">#0097A7</color>
+
+    <!-- Modern Surface Colors -->
+    <color name="bg_light">#F5F9FF</color> <!-- Very light blue background -->
+    <color name="surface_light">#FFFFFF</color>
+    <color name="card_stroke">#E3F2FD</color>
+
+    <!-- Dark Theme Support -->
+    <color name="bg_dark">#0F172A</color> <!-- Deep Slate -->
+    <color name="surface_dark">#1E293B</color>
+    <color name="surface_elevated">#334155</color>
+    <color name="card_dark">#1E293B</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_primary_dark">#F8FAFC</color>
+    <color name="text_secondary_dark">#CBD5E1</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Feature Card Colors (Gradients) -->
+    <color name="grad_scanner_start">#00E5FF</color>
+    <color name="grad_scanner_end">#2979FF</color>
+    
+    <color name="grad_history_start">#69F0AE</color>
+    <color name="grad_history_end">#00E676</color>
+    
+    <color name="grad_dictionary_start">#FFD740</color>
+    <color name="grad_dictionary_end">#FF9100</color>
+    
+    <color name="grad_quiz_start">#E040FB</color>
+    <color name="grad_quiz_end">#D500F9</color>
+    
+    <color name="grad_practice_start">#FF4081</color>
+    <color name="grad_practice_end">#F50057</color>
+
+    <color name="card_scanner">#E0F2FE</color> <!-- Keep legacy for fallback -->
+    <color name="card_scanner_dark">#0284C7</color>
+    <color name="card_history">#F0FDF4</color>
+    <color name="card_history_dark">#16A34A</color>
+    <color name="card_dictionary">#FFF7ED</color>
+    <color name="card_dictionary_dark">#EA580C</color>
+    <color name="card_quiz">#FAF5FF</color>
+    <color name="card_quiz_dark">#9333EA</color>
+
+    <!-- Status Colors -->
+    <color name="success">#10B981</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+</resources>
